@@ -1,0 +1,1118 @@
+[05-Feb-2026 02:27:22 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:27:22 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:27:32 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:27:32 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:27:33 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:27:33 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:27:34 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:27:34 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:27:34 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:27:34 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:27:34 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:27:34 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:28:22 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 3
+[05-Feb-2026 02:28:22 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 3
+[05-Feb-2026 02:28:43 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/admin_dashboard.php on line 3
+[05-Feb-2026 02:28:43 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/admin_dashboard.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/admin_dashboard.php on line 3
+[05-Feb-2026 02:28:49 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/admin_dashboard.php on line 3
+[05-Feb-2026 02:28:49 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/admin_dashboard.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/admin_dashboard.php on line 3
+[05-Feb-2026 02:29:42 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:29:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:29:46 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:29:46 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:29:56 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:29:56 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:29:56 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:29:56 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:29:57 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:29:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:29:57 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:29:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:29:57 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:29:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:29 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:29 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:29 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:29 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:30 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:30 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:30 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:30 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:30 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:30 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:31 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:31 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:32 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:32 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:46 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:46 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:46 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:46 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:54 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:54 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:54 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:30:54 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:31:03 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:31:03 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:31:03 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:31:03 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:31:05 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:31:05 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:31:08 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:31:08 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:31:13 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:31:13 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:31:13 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:31:13 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:31:25 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:31:25 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:31:25 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:31:25 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:18 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:18 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:18 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:19 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:19 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:26 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:26 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:26 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:27 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:27 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:35 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:35 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:35 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:35 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:36 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:36 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:45 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:45 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:45 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:45 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:46 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:46 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:57 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:57 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:57 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:32:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:33:04 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:33:04 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:33:14 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:33:14 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:33:26 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:33:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:33:39 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:33:39 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:33:40 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:33:40 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:33:40 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:33:40 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:33:40 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:33:40 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:33:41 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:33:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:34:22 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:34:22 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:36:05 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:36:05 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:43:19 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/admin_dashboard.php on line 3
+[05-Feb-2026 02:43:19 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/admin_dashboard.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/admin_dashboard.php on line 3
+[05-Feb-2026 02:43:39 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/admin_dashboard.php on line 3
+[05-Feb-2026 02:43:39 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/admin_dashboard.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/admin_dashboard.php on line 3
+[05-Feb-2026 02:44:50 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/admin_dashboard.php on line 3
+[05-Feb-2026 02:44:50 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/admin_dashboard.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/admin_dashboard.php on line 3
+[05-Feb-2026 02:44:59 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:44:59 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:45:13 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:45:13 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 3
+[05-Feb-2026 02:50:43 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 3
+[05-Feb-2026 02:50:43 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 3
+[05-Feb-2026 02:52:01 UTC] PHP Warning:  require(includes/db.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 3
+[05-Feb-2026 02:52:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/db.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 3
+[05-Feb-2026 02:53:34 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 12
+[05-Feb-2026 02:53:47 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 12
+[05-Feb-2026 02:56:15 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'your_db_user'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/index.php(3): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 02:56:20 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'your_db_user'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/index.php(3): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 02:56:38 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 12
+[05-Feb-2026 02:56:51 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'your_db_user'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/index.php(3): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 02:59:45 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'your_db_user'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/index.php(3): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 02:59:46 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'your_db_user'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/index.php(3): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 02:59:56 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 12
+[05-Feb-2026 03:00:02 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'your_db_user'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/index.php(3): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 03:00:04 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'your_db_user'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/index.php(3): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 03:00:09 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'your_db_user'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/index.php(3): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 03:00:09 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'your_db_user'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/index.php(3): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 03:00:09 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'your_db_user'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/index.php(3): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 03:00:09 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'your_db_user'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/index.php(3): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 03:00:09 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'your_db_user'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/index.php(3): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 03:00:09 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'your_db_user'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/index.php(3): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 03:00:25 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 12
+[05-Feb-2026 03:01:45 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 12
+[05-Feb-2026 03:01:51 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'your_db_user'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/index.php(3): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 03:03:04 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'dsrportal'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/index.php(3): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 03:03:17 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 12
+[05-Feb-2026 03:03:37 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'dsrportal'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/index.php(3): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 03:12:52 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'dsrportal'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/index.php(3): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 03:16:36 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'dsrportal'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/index.php(3): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 03:16:38 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'dsrportal'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/index.php(3): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 03:16:39 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'dsrportal'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/index.php(3): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 03:16:40 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'dsrportal'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/index.php(3): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 03:18:55 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'dsrportal'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/index.php(3): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 03:19:18 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'dsrportal'@'localhost' (using password: YES) in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php:19
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php(13): require()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/includes/db.php on line 19
+[05-Feb-2026 06:33:49 UTC] PHP Warning:  Undefined array key "expense_month" in /home/goodaiwj/dsrportal.goodhand88.com/overhead.php on line 16
+[05-Feb-2026 06:33:51 UTC] PHP Warning:  Undefined array key "expense_month" in /home/goodaiwj/dsrportal.goodhand88.com/overhead.php on line 16
+[06-Feb-2026 04:51:38 UTC] PHP Warning:  Undefined array key "username" in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 25
+[06-Feb-2026 04:51:38 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 25
+[06-Feb-2026 04:51:38 UTC] PHP Warning:  Undefined array key "password" in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 26
+[06-Feb-2026 04:51:38 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 26
+[06-Feb-2026 05:05:40 UTC] PHP Warning:  Undefined array key "username" in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 25
+[06-Feb-2026 05:05:40 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 25
+[06-Feb-2026 05:05:40 UTC] PHP Warning:  Undefined array key "password" in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 26
+[06-Feb-2026 05:05:40 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 26
+[07-Feb-2026 06:21:39 UTC] PHP Warning:  Undefined array key "grid_service_or" in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 40
+[07-Feb-2026 06:21:39 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 40
+[07-Feb-2026 06:21:39 UTC] PHP Warning:  Undefined array key "grid_service_or" in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 40
+[07-Feb-2026 06:21:39 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 40
+[07-Feb-2026 06:21:39 UTC] PHP Warning:  Undefined array key "grid_service_or" in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 40
+[07-Feb-2026 06:21:39 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 40
+[07-Feb-2026 06:21:39 UTC] PHP Warning:  Undefined array key "grid_service_or" in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 40
+[07-Feb-2026 06:21:39 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 40
+[07-Feb-2026 06:21:39 UTC] PHP Warning:  Undefined array key "grid_service_or" in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 40
+[07-Feb-2026 06:21:39 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 40
+[08-Feb-2026 20:14:43 UTC] PHP Warning:  Undefined array key "username" in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 25
+[08-Feb-2026 20:14:43 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 25
+[08-Feb-2026 20:14:43 UTC] PHP Warning:  Undefined array key "password" in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 26
+[08-Feb-2026 20:14:43 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 26
+[08-Feb-2026 20:14:44 UTC] PHP Warning:  Undefined array key "username" in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 25
+[08-Feb-2026 20:14:44 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 25
+[08-Feb-2026 20:14:44 UTC] PHP Warning:  Undefined array key "password" in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 26
+[08-Feb-2026 20:14:44 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 26
+[09-Feb-2026 01:17:42 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'password' in 'INSERT INTO' in /home/goodaiwj/dsrportal.goodhand88.com/admin_users.php:29
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/admin_users.php(29): PDO->prepare()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/admin_users.php on line 29
+[09-Feb-2026 01:18:08 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'password' in 'INSERT INTO' in /home/goodaiwj/dsrportal.goodhand88.com/admin_users.php:29
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/admin_users.php(29): PDO->prepare()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/admin_users.php on line 29
+[09-Feb-2026 01:19:06 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'password' in 'INSERT INTO' in /home/goodaiwj/dsrportal.goodhand88.com/admin_users.php:29
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/admin_users.php(29): PDO->prepare()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/admin_users.php on line 29
+[09-Feb-2026 01:21:31 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'password' in 'INSERT INTO' in /home/goodaiwj/dsrportal.goodhand88.com/admin_users.php:29
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/admin_users.php(29): PDO->prepare()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/admin_users.php on line 29
+[10-Feb-2026 01:17:43 UTC] PHP Warning:  Undefined array key "expense_month" in /home/goodaiwj/dsrportal.goodhand88.com/overhead.php on line 16
+[10-Feb-2026 15:22:19 UTC] PHP Warning:  include(includes/dsr_modals.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 198
+[10-Feb-2026 15:22:19 UTC] PHP Warning:  include(): Failed opening 'includes/dsr_modals.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 198
+[10-Feb-2026 15:29:21 UTC] PHP Warning:  include(includes/dsr_modals.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 197
+[10-Feb-2026 15:29:21 UTC] PHP Warning:  include(): Failed opening 'includes/dsr_modals.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 197
+[10-Feb-2026 15:38:44 UTC] PHP Warning:  include(includes/dsr_modals.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 197
+[10-Feb-2026 15:38:44 UTC] PHP Warning:  include(): Failed opening 'includes/dsr_modals.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 197
+[10-Feb-2026 15:40:47 UTC] PHP Warning:  include(includes/dsr_modals.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 197
+[10-Feb-2026 15:40:47 UTC] PHP Warning:  include(): Failed opening 'includes/dsr_modals.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 197
+[10-Feb-2026 15:54:42 UTC] PHP Warning:  include(includes/dsr_modals.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 197
+[10-Feb-2026 15:54:42 UTC] PHP Warning:  include(): Failed opening 'includes/dsr_modals.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 197
+[10-Feb-2026 15:54:56 UTC] PHP Warning:  include(includes/dsr_modals.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 197
+[10-Feb-2026 15:54:56 UTC] PHP Warning:  include(): Failed opening 'includes/dsr_modals.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 197
+[10-Feb-2026 15:55:00 UTC] PHP Warning:  include(includes/dsr_modals.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 197
+[10-Feb-2026 15:55:00 UTC] PHP Warning:  include(): Failed opening 'includes/dsr_modals.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 197
+[10-Feb-2026 15:55:10 UTC] PHP Warning:  include(includes/dsr_modals.php): Failed to open stream: No such file or directory in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 197
+[10-Feb-2026 15:55:10 UTC] PHP Warning:  include(): Failed opening 'includes/dsr_modals.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 197
+[10-Feb-2026 16:21:26 UTC] PHP Warning:  Undefined variable $request_status in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 113
+[10-Feb-2026 16:21:26 UTC] PHP Warning:  Undefined variable $request_status in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 113
+[10-Feb-2026 16:41:29 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'description' in 'INSERT INTO' in /home/goodaiwj/dsrportal.goodhand88.com/dashboard.php:18
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/dashboard.php(18): PDO->prepare()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/dashboard.php on line 18
+[10-Feb-2026 16:44:29 UTC] PHP Warning:  Undefined array key "description" in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:29 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:29 UTC] PHP Warning:  Undefined array key "description" in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:29 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:29 UTC] PHP Warning:  Undefined array key "description" in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:29 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:29 UTC] PHP Warning:  Undefined array key "description" in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:29 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:29 UTC] PHP Warning:  Undefined array key "description" in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:29 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:50 UTC] PHP Warning:  Undefined array key "description" in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:50 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:50 UTC] PHP Warning:  Undefined array key "description" in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:50 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:50 UTC] PHP Warning:  Undefined array key "description" in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:50 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:50 UTC] PHP Warning:  Undefined array key "description" in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:50 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:50 UTC] PHP Warning:  Undefined array key "description" in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:50 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:55 UTC] PHP Warning:  Undefined array key "description" in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:55 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:55 UTC] PHP Warning:  Undefined array key "description" in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:55 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:55 UTC] PHP Warning:  Undefined array key "description" in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:55 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:55 UTC] PHP Warning:  Undefined array key "description" in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:55 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:55 UTC] PHP Warning:  Undefined array key "description" in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:44:55 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 202
+[10-Feb-2026 16:46:07 UTC] PHP Warning:  Undefined variable $request_status in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 108
+[10-Feb-2026 16:46:07 UTC] PHP Warning:  Undefined variable $request_status in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 108
+[10-Feb-2026 16:46:55 UTC] PHP Warning:  Undefined variable $request_status in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 108
+[10-Feb-2026 16:46:55 UTC] PHP Warning:  Undefined variable $request_status in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 108
+[12-Feb-2026 21:47:58 UTC] PHP Warning:  Undefined array key "username" in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 20
+[12-Feb-2026 21:47:58 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 20
+[12-Feb-2026 21:47:58 UTC] PHP Warning:  Undefined array key "password" in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 21
+[12-Feb-2026 21:47:58 UTC] PHP Warning:  Undefined array key "username" in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 20
+[12-Feb-2026 21:47:58 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 20
+[12-Feb-2026 21:47:58 UTC] PHP Warning:  Undefined array key "password" in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 21
+[13-Feb-2026 05:22:21 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 309
+[13-Feb-2026 05:22:21 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 322
+[13-Feb-2026 05:22:21 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 580
+[13-Feb-2026 05:22:33 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 309
+[13-Feb-2026 05:22:33 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 322
+[13-Feb-2026 05:22:33 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 580
+[13-Feb-2026 05:23:24 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 309
+[13-Feb-2026 05:23:24 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 322
+[13-Feb-2026 05:23:24 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 580
+[13-Feb-2026 05:24:26 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 309
+[13-Feb-2026 05:24:26 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 322
+[13-Feb-2026 05:24:26 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 580
+[13-Feb-2026 05:32:15 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 2
+[13-Feb-2026 05:32:15 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 2
+[13-Feb-2026 05:32:15 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 4
+[13-Feb-2026 05:32:15 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 5
+[13-Feb-2026 05:32:15 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 6
+[13-Feb-2026 05:32:15 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 7
+[13-Feb-2026 05:32:15 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 8
+[13-Feb-2026 05:32:15 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 9
+[13-Feb-2026 05:32:15 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[13-Feb-2026 05:32:15 UTC] PHP Warning:  Undefined variable $tech_list in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 157
+[13-Feb-2026 05:32:15 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 157
+[13-Feb-2026 05:32:15 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 429
+[13-Feb-2026 05:32:20 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 2
+[13-Feb-2026 05:32:20 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 2
+[13-Feb-2026 05:32:20 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 4
+[13-Feb-2026 05:32:20 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 5
+[13-Feb-2026 05:32:20 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 6
+[13-Feb-2026 05:32:20 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 7
+[13-Feb-2026 05:32:20 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 8
+[13-Feb-2026 05:32:20 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 9
+[13-Feb-2026 05:32:20 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[13-Feb-2026 05:32:20 UTC] PHP Warning:  Undefined variable $tech_list in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 157
+[13-Feb-2026 05:32:20 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 157
+[13-Feb-2026 05:32:20 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 429
+[13-Feb-2026 05:32:21 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 2
+[13-Feb-2026 05:32:21 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 2
+[13-Feb-2026 05:32:21 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 4
+[13-Feb-2026 05:32:21 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 5
+[13-Feb-2026 05:32:21 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 6
+[13-Feb-2026 05:32:21 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 7
+[13-Feb-2026 05:32:21 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 8
+[13-Feb-2026 05:32:21 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 9
+[13-Feb-2026 05:32:21 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[13-Feb-2026 05:32:21 UTC] PHP Warning:  Undefined variable $tech_list in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 157
+[13-Feb-2026 05:32:21 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 157
+[13-Feb-2026 05:32:21 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 429
+[13-Feb-2026 05:32:40 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 2
+[13-Feb-2026 05:32:40 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 2
+[13-Feb-2026 05:32:40 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 4
+[13-Feb-2026 05:32:40 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 5
+[13-Feb-2026 05:32:40 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 6
+[13-Feb-2026 05:32:40 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 7
+[13-Feb-2026 05:32:40 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 8
+[13-Feb-2026 05:32:40 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 9
+[13-Feb-2026 05:32:40 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[13-Feb-2026 05:32:40 UTC] PHP Warning:  Undefined variable $tech_list in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 157
+[13-Feb-2026 05:32:40 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 157
+[13-Feb-2026 05:32:40 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 429
+[18-Feb-2026 06:34:45 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[18-Feb-2026 06:34:45 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[18-Feb-2026 06:34:45 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[18-Feb-2026 06:34:45 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[18-Feb-2026 06:38:39 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[18-Feb-2026 06:40:04 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[18-Feb-2026 07:14:54 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[18-Feb-2026 07:15:44 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[18-Feb-2026 07:19:21 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[18-Feb-2026 07:26:30 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[18-Feb-2026 07:27:05 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[18-Feb-2026 07:29:04 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[18-Feb-2026 07:31:04 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[18-Feb-2026 07:37:59 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[18-Feb-2026 07:42:03 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[18-Feb-2026 08:31:28 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[18-Feb-2026 08:32:08 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[20-Feb-2026 02:29:03 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[20-Feb-2026 02:30:48 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[20-Feb-2026 02:36:49 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[24-Feb-2026 02:50:22 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[04-Mar-2026 03:15:07 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[04-Mar-2026 03:21:04 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 37
+[04-Mar-2026 03:30:25 UTC] PHP Warning:  Undefined variable $report_id in /home/goodaiwj/dsrportal.goodhand88.com/process_dsr.php on line 48
+[04-Mar-2026 08:34:11 UTC] PHP Warning:  Undefined array key "reason" in /home/goodaiwj/dsrportal.goodhand88.com/global_reports.php on line 165
+[04-Mar-2026 08:34:11 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/global_reports.php on line 165
+[04-Mar-2026 08:34:11 UTC] PHP Warning:  Undefined array key "reason" in /home/goodaiwj/dsrportal.goodhand88.com/global_reports.php on line 165
+[04-Mar-2026 08:34:11 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/goodaiwj/dsrportal.goodhand88.com/global_reports.php on line 165
+[06-Mar-2026 08:17:20 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '21' for key 'PRIMARY' in /home/goodaiwj/dsrportal.goodhand88.com/dashboard.php:28
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/dashboard.php(28): PDOStatement->execute()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/dashboard.php on line 28
+[06-Mar-2026 09:18:01 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:01 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:01 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:18:01 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:18:01 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:18:01 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:18:01 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:18:01 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:18:01 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:18:01 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:18:01 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:18:01 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:18:04 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:04 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:04 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:18:04 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:18:04 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:18:04 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:18:04 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:18:04 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:18:04 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:18:04 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:18:04 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:18:04 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:18:08 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:08 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:08 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:18:08 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:18:08 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:18:08 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:18:08 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:18:08 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:18:08 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:18:08 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:18:08 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:18:08 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:18:11 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:11 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:11 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:18:11 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:18:11 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:18:11 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:18:11 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:18:11 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:18:11 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:18:11 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:18:11 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:18:11 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:18:13 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:13 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:13 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:18:13 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:18:13 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:18:13 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:18:13 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:18:13 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:18:13 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:18:13 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:18:13 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:18:13 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:18:15 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:15 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:15 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:18:15 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:18:15 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:18:15 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:18:15 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:18:15 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:18:15 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:18:15 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:18:15 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:18:15 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:18:16 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:16 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:16 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:18:16 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:18:16 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:18:16 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:18:16 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:18:16 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:18:16 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:18:16 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:18:16 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:18:16 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:18:18 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:18 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:18 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:18:18 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:18:18 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:18:18 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:18:18 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:18:18 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:18:18 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:18:18 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:18:18 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:18:18 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:18:19 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:19 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:19 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:18:19 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:18:19 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:18:19 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:18:19 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:18:19 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:18:19 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:18:19 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:18:19 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:18:19 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:18:21 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:21 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:21 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:18:21 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:18:21 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:18:21 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:18:21 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:18:21 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:18:21 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:18:21 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:18:21 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:18:21 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:18:23 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:23 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:23 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:18:23 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:18:23 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:18:23 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:18:23 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:18:23 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:18:23 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:18:23 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:18:23 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:18:23 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:18:26 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:26 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:26 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:18:26 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:18:26 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:18:26 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:18:26 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:18:26 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:18:26 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:18:26 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:18:26 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:18:26 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:18:27 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:27 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:27 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:18:27 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:18:27 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:18:27 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:18:27 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:18:27 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:18:27 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:18:27 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:18:27 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:18:27 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:18:30 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:30 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:30 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:18:30 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:18:30 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:18:30 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:18:30 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:18:30 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:18:30 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:18:30 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:18:30 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:18:30 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:18:34 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:34 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:34 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:18:34 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:18:34 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:18:34 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:18:34 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:18:34 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:18:34 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:18:34 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:18:34 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:18:34 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:18:38 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:18:49 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:49 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:18:49 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:18:49 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:18:49 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:18:49 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:18:49 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:18:49 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:18:49 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:18:49 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:18:49 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:18:49 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:19:06 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:19:06 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:19:06 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:19:06 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:19:06 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:19:06 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:19:06 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:19:06 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:19:06 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:19:06 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:19:06 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:19:06 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:19:14 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:19:14 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:19:14 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:19:14 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:19:14 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:19:14 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:19:14 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:19:14 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:19:14 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:19:14 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:19:14 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:19:14 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:19:27 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:19:27 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:19:27 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:19:27 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:19:27 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:19:27 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:19:27 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:19:27 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:19:27 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:19:27 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:19:27 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:19:27 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:19:31 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:19:31 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:19:31 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:19:31 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:19:31 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:19:31 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:19:31 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:19:31 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:19:31 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:19:31 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:19:31 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:19:31 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:19:39 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:19:39 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:19:39 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:19:39 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:19:39 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:19:39 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:19:39 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:19:39 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:19:39 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:19:39 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:19:39 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:19:39 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:19:43 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:19:43 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:19:43 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:19:43 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:19:43 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:19:43 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:19:43 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:19:43 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:19:43 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:19:43 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:19:43 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:19:43 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:19:46 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:19:46 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:19:46 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:19:46 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:19:46 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:19:46 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:19:46 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:19:46 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:19:46 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:19:46 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:19:46 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:19:46 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:20:00 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:20:00 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:20:00 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:20:00 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:20:00 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:20:00 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:20:00 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:20:00 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:20:00 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:20:00 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:20:00 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:20:00 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:20:08 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:20:08 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:20:08 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:20:08 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:20:08 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:20:08 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:20:08 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:20:08 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:20:08 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:20:08 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:20:08 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:20:08 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:20:13 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:20:13 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:20:13 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:20:13 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:20:13 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:20:13 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:20:13 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:20:13 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:20:13 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:20:13 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:20:13 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:20:13 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:20:18 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:20:21 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:20:21 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:20:21 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:20:21 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:20:21 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:20:21 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:20:21 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:20:21 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:20:21 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:20:21 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:20:21 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:20:21 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:20:43 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:20:43 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:20:43 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:20:43 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:20:43 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:20:43 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:20:43 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:20:43 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:20:43 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:20:43 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:20:43 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:20:43 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:20:46 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:20:46 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:20:46 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:20:46 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:20:46 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:20:46 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:20:46 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:20:46 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:20:46 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:20:46 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:20:46 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:20:46 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:20:54 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:20:54 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:20:54 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:20:54 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:20:54 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:20:54 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:20:54 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:20:54 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:20:54 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:20:54 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:20:54 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:20:54 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[06-Mar-2026 09:21:00 UTC] PHP Warning:  Undefined variable $view_mode in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:21:00 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 14
+[06-Mar-2026 09:21:00 UTC] PHP Warning:  Undefined variable $sales_items in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 16
+[06-Mar-2026 09:21:00 UTC] PHP Warning:  Undefined variable $techs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 17
+[06-Mar-2026 09:21:00 UTC] PHP Warning:  Undefined variable $expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 18
+[06-Mar-2026 09:21:00 UTC] PHP Warning:  Undefined variable $hw_expenses in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 19
+[06-Mar-2026 09:21:00 UTC] PHP Warning:  Undefined variable $repairs in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 20
+[06-Mar-2026 09:21:00 UTC] PHP Warning:  Undefined variable $incoming_cash_total in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 21
+[06-Mar-2026 09:21:00 UTC] PHP Warning:  Undefined variable $mtd_sales_excl_today in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 23
+[06-Mar-2026 09:21:00 UTC] PHP Warning:  Undefined variable $days_in_month in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 24
+[06-Mar-2026 09:21:00 UTC] PHP Warning:  Undefined variable $day_of_report in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 25
+[06-Mar-2026 09:21:00 UTC] PHP Warning:  Undefined variable $is_admin_view in /home/goodaiwj/dsrportal.goodhand88.com/daily_report.php on line 28
+[07-Mar-2026 06:04:46 UTC] PHP Parse error:  Unclosed '{' on line 6 in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 126
+[07-Mar-2026 06:04:54 UTC] PHP Parse error:  Unclosed '{' on line 6 in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 126
+[07-Mar-2026 06:26:52 UTC] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in /home/goodaiwj/dsrportal.goodhand88.com/index.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 6
+[07-Mar-2026 06:26:54 UTC] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in /home/goodaiwj/dsrportal.goodhand88.com/index.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 6
+[07-Mar-2026 06:26:57 UTC] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in /home/goodaiwj/dsrportal.goodhand88.com/index.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/index.php on line 6
+[08-Mar-2026 04:19:03 UTC] PHP Warning:  Undefined array key "HTTPS" in /home/goodaiwj/dsrportal.goodhand88.com/backup_manager.php on line 236
+[08-Mar-2026 04:19:26 UTC] PHP Warning:  Undefined array key "HTTPS" in /home/goodaiwj/dsrportal.goodhand88.com/backup_manager.php on line 236
+[09-Mar-2026 02:02:41 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'goodaiwj_dsrportal.rma_tickets' doesn't exist in /home/goodaiwj/dsrportal.goodhand88.com/rma_store.php:36
+Stack trace:
+#0 /home/goodaiwj/dsrportal.goodhand88.com/rma_store.php(36): PDO->prepare()
+#1 {main}
+  thrown in /home/goodaiwj/dsrportal.goodhand88.com/rma_store.php on line 36
